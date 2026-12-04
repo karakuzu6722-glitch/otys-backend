@@ -68,8 +68,8 @@ public class ApplicationService(
     public async Task<ListResult<MyApplicationDto>> GetMineAsync(CancellationToken ct = default)
     {
         var userId = UserId;
-        var items = await ProjectForApplicant(db.MembershipApplications.Where(a => a.ApplicantId == userId))
-            .OrderByDescending(a => a.AppliedAt).ThenByDescending(a => a.Id)
+        var items = await ProjectForApplicant(db.MembershipApplications.Where(a => a.ApplicantId == userId)
+                .OrderByDescending(a => a.AppliedAt).ThenByDescending(a => a.Id))
             .ToListAsync(ct);
         return new ListResult<MyApplicationDto>(items, items.Count == 0 ? Messages.NoApplicationsYet : null);
     }
