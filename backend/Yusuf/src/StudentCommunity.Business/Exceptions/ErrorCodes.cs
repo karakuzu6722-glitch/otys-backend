@@ -1,0 +1,58 @@
+namespace StudentCommunity.Business.Exceptions;
+
+public static class ErrorCodes
+{
+    public const string ValidationFailed = "VALIDATION_FAILED";
+    public const string InvalidCredentials = "INVALID_CREDENTIALS";
+    public const string Unauthorized = "UNAUTHORIZED";
+    public const string Forbidden = "FORBIDDEN";
+    public const string FeatureDisabled = "FEATURE_DISABLED";
+    public const string CommunityNotFound = "COMMUNITY_NOT_FOUND";
+    public const string CommunityNotActive = "COMMUNITY_NOT_ACTIVE";
+    public const string ApplicationNotFound = "APPLICATION_NOT_FOUND";
+    public const string EventNotFound = "EVENT_NOT_FOUND";
+    public const string UserNotFound = "USER_NOT_FOUND";
+    public const string MembershipNotFound = "MEMBERSHIP_NOT_FOUND";
+    public const string TeamRoleNotFound = "TEAM_ROLE_NOT_FOUND";
+    public const string NoManagedCommunity = "NO_MANAGED_COMMUNITY";
+    public const string CommunityNotAccepting = "COMMUNITY_NOT_ACCEPTING";
+    public const string DuplicateApplication = "DUPLICATE_APPLICATION";
+    public const string ApplicationLimitReached = "APPLICATION_LIMIT_REACHED";
+    public const string CommunityPassiveCannotEvaluate = "COMMUNITY_PASSIVE_CANNOT_EVALUATE";
+    public const string ApplicationAlreadyDecided = "APPLICATION_ALREADY_DECIDED";
+    public const string CommunityPassive = "COMMUNITY_PASSIVE";
+    public const string CommunityNameExists = "COMMUNITY_NAME_EXISTS";
+    public const string CommunityAlreadyPassive = "COMMUNITY_ALREADY_PASSIVE";
+    public const string CommunityAlreadyActive = "COMMUNITY_ALREADY_ACTIVE";
+    public const string PresidentNotEligible = "PRESIDENT_NOT_ELIGIBLE";
+    public const string PresidentAlreadyAssigned = "PRESIDENT_ALREADY_ASSIGNED";
+    public const string PresidentNotMember = "PRESIDENT_NOT_MEMBER";
+    public const string AlreadyPresident = "ALREADY_PRESIDENT";
+    public const string NoActivePresident = "NO_ACTIVE_PRESIDENT";
+    public const string OnlyActiveMembers = "ONLY_ACTIVE_MEMBERS";
+    public const string AlreadyInTeam = "ALREADY_IN_TEAM";
+    public const string TeamRoleAlreadyEnded = "TEAM_ROLE_ALREADY_ENDED";
+    public const string MembershipNotActive = "MEMBERSHIP_NOT_ACTIVE";
+    public const string MembershipIsPresident = "MEMBERSHIP_IS_PRESIDENT";
+    public const string EventNotPending = "EVENT_NOT_PENDING";
+    public const string EventNotRejected = "EVENT_NOT_REJECTED";
+    public const string EventNotCompleted = "EVENT_NOT_COMPLETED";
+    public const string ResultAlreadyRecorded = "RESULT_ALREADY_RECORDED";
+    public const string EventNotCorrectable = "EVENT_NOT_CORRECTABLE";
+    public const string LimitBelowCurrentUsage = "LIMIT_BELOW_CURRENT_USAGE";
+    public const string ConcurrencyConflict = "CONCURRENCY_CONFLICT";
+    public const string RejectionReasonRequired = "REJECTION_REASON_REQUIRED";
+    public const string ReasonRequired = "REASON_REQUIRED";
+    public const string TitleRequired = "TITLE_REQUIRED";
+    public const string EventStartInPast = "EVENT_START_IN_PAST";
+    public const string EventEndBeforeStart = "EVENT_END_BEFORE_START";
+    public const string AnnouncementEndBeforeStart = "ANNOUNCEMENT_END_BEFORE_START";
+    public const string InvalidLimit = "INVALID_LIMIT";
+    public const string PasswordConfirmationMismatch = "PASSWORD_CONFIRMATION_MISMATCH";
+    public const string PasswordSameAsOld = "PASSWORD_SAME_AS_OLD";
+    public const string CurrentPasswordInvalid = "CURRENT_PASSWORD_INVALID";
+    public const string PasswordPolicyViolation = "PASSWORD_POLICY_VIOLATION";
+    public const string InternalError = "INTERNAL_ERROR";
+    public const string ApplicantAlreadyMember = "APPLICANT_ALREADY_MEMBER";
+    public const string DataConflict = "DATA_CONFLICT";
+}
