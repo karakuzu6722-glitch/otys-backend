@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <UserSecretsId>student-community-webapi-07e66e68-dde7-472c-aaf8-fbd73f9c91cf</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.*" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.*">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\StudentCommunity.Business\StudentCommunity.Business.csproj" />
+    <ProjectReference Include="..\StudentCommunity.DataAccess\StudentCommunity.DataAccess.csproj" />
+    <ProjectReference Include="..\StudentCommunity.Entities\StudentCommunity.Entities.csproj" />
+  </ItemGroup>
+
+</Project>
