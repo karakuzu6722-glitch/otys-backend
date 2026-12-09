@@ -1,0 +1,13 @@
+# Her klasöre dokunan PR'da o klasörün sahibinden onay istenir.
+# Sonraki eşleşen satır öncekini ezer; bu yüzden genel kural en üstte.
+# Sahip, repoda yazma yetkisi olan bir collaborator olmalı; değilse GitHub satırı yok sayar.
+
+# Klasörü olmayan her şey (harita, bu dosya, kök dosyalar): repo sahibi
+*                   @karakuzu6722-glitch
+
+/backend/Mahmut/    @karakuzu6722-glitch
+
+# TODO: aşağıdaki satırların başındaki # işaretini kaldırıp gerçek GitHub kullanıcı adlarını yaz.
+# /backend/Abidin/  @ABIDIN_GITHUB_KULLANICI_ADI
+# /backend/Burak/   @BURAK_GITHUB_KULLANICI_ADI
+# /backend/Yusuf/   @YUSUF_GITHUB_KULLANICI_ADI
